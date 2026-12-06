@@ -108,7 +108,24 @@ print(f"Welcome to {me.name}'s profile 🚀")
 <br/>
 
 <!--- Skills & Tools --->
-<p align="left">&nbsp;<a href="https://www.python.org/"><img src="https://techstack-generator.vercel.app/python-icon.svg" alt="python" width="42" height="42"/></a>&nbsp;<a href="https://www.djangoproject.com/"><img src="https://techstack-generator.vercel.app/django-icon.svg" alt="django" width="42" height="42"/></a>&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://techstack-generator.vercel.app/js-icon.svg" alt="js" width="42" height="42"/></a>&nbsp;<a href="https://www.typescriptlang.org/"><img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="ts" width="42" height="42"/></a>&nbsp;<a href="https://reactjs.org/"><img src="https://techstack-generator.vercel.app/react-icon.svg" alt="react" width="42" height="42"/></a>&nbsp;<a href="https://vuejs.org/"><img src="https://github.com/abdulrahim-ramadan/abdulrahim-ramadan/blob/main/Files/vuejs.gif" alt="vue" width="42" height="42"/></a>&nbsp;<a href="https://www.mysql.com/"><img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="mysql" width="42" height="42"/></a>&nbsp;<a href="https://www.docker.com/"><img src="https://github.com/abdulrahim-ramadan/abdulrahim-ramadan/blob/main/Files/Docker.gif" alt="docker" width="42" height="42"/></a>&nbsp;<a href="https://github.com/"><img src="https://techstack-generator.vercel.app/github-icon.svg" alt="github" width="42" height="42"/></a>&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://github.com/abdulrahim-ramadan/abdulrahim-ramadan/blob/main/Files/html5.gif" alt="html" width="42" height="42"/></a>&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://github.com/abdulrahim-ramadan/abdulrahim-ramadan/blob/main/Files/css3.gif" alt="css" width="42" height="42"/></a>&nbsp;<a href="https://getbootstrap.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="42" height="42"/></a>&nbsp;<a href="https://code.visualstudio.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="42" height="42"/></a>&nbsp;<a href="https://git-scm.com/"><img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" alt="git" width="42" height="42"/></a>&nbsp;<a href="https://www.kali.org/"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/kali-linux.svg" alt="kali" width="42" height="42"/></a></p>
+<!--- Skills & Tools --->
+<p align="left">
+<a href="https://www.python.org/"><img src="Files/python.gif" alt="python" width="42" height="42"/></a>&nbsp;
+<a href="https://www.djangoproject.com/"><img src="Files/django.gif" alt="django" width="42" height="42"/></a>&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="Files/js.gif" alt="js" width="42" height="42"/></a>&nbsp;
+<a href="https://www.typescriptlang.org/"><img src="Files/ts.gif" alt="ts" width="42" height="42"/></a>&nbsp;
+<a href="https://reactjs.org/"><img src="Files/react.gif" alt="react" width="42" height="42"/></a>&nbsp;
+<a href="https://vuejs.org/"><img src="Files/vue.gif" alt="vue" width="42" height="42"/></a>&nbsp;
+<a href="https://www.mysql.com/"><img src="Files/mysql.gif" alt="mysql" width="42" height="42"/></a>&nbsp;
+<a href="https://www.docker.com/"><img src="Files/docker.gif" alt="docker" width="42" height="42"/></a>&nbsp;
+<a href="https://github.com/"><img src="Files/github.gif" alt="github" width="42" height="42"/></a>&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="Files/html.gif" alt="html" width="42" height="42"/></a>&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="Files/css.gif" alt="css" width="42" height="42"/></a>&nbsp;
+<a href="https://getbootstrap.com/"><img src="Files/bootstrap.gif" alt="bootstrap" width="42" height="42"/></a>&nbsp;
+<a href="https://code.visualstudio.com/"><img src="Files/vscode.gif" alt="vscode" width="42" height="42"/></a>&nbsp;
+<a href="https://git-scm.com/"><img src="Files/git.gif" alt="git" width="42" height="42"/></a>&nbsp;
+<a href="https://www.kali.org/"><img src="Files/kali.gif" alt="kali" width="42" height="42"/></a>
+</p>
         
 
 <div align="center">
